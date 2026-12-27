@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth bg-black text-zinc-100 [&::-webkit-scrollbar]:w-2 [&::-webkit-scrollbar-track]:bg-neutral-950 [&::-webkit-scrollbar-thumb]:bg-lime-400/75 [&::-webkit-scrollbar-thumb]:rounded-full">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart PC &amp; Laptop Optimizer • ELC261</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-black text-zinc-100 font-sans antialiased overflow-x-hidden selection:bg-lime-400 selection:text-black">
+
+    <!-- Fixed Right-Side Vertical Scroller Navbar (100% Tailwind) -->
+    <nav id="side-nav" aria-label="Section navigation" class="hidden md:flex fixed right-3 lg:right-6 top-1/2 -translate-y-1/2 z-50 flex-col items-center gap-4">
+        <div class="pointer-events-none absolute -top-28 -bottom-28 left-1/2 -translate-x-1/2 w-[1.5px] bg-lime-400/50 -z-10"></div>
+
+        <a href="#overview" data-section="overview" class="nav-card w-20 lg:w-24 py-2.5 px-2 rounded-xl border flex flex-col items-center gap-1.5 text-xs text-center transition-all duration-200 bg-lime-400 border-lime-300 text-black font-bold shadow-[0_0_24px_rgba(163,230,53,0.55)]">
+            <span class="nav-dot w-2.5 h-2.5 rounded-full bg-white border-2 border-black shadow-[0_0_8px_#ffffff]"></span>
+            <span>Overview</span>
+        </a>
+        <a href="#optimizer" data-section="optimizer" class="nav-card w-20 lg:w-24 py-2.5 px-2 rounded-xl border flex flex-col items-center gap-1.5 text-xs text-center transition-all duration-200 bg-neutral-950/95 border-white/15 text-zinc-400 hover:border-lime-400/50 hover:text-zinc-100">
+            <span class="nav-dot w-2.5 h-2.5 rounded-full bg-lime-400 shadow-[0_0_8px_rgba(163,230,53,0.8)]"></span>
+            <span>Optimizer</span>
+        </a>
+        <a href="#team" data-section="team" class="nav-card w-20 lg:w-24 py-2.5 px-2 rounded-xl border flex flex-col items-center gap-1.5 text-xs text-center transition-all duration-200 bg-neutral-950/95 border-white/15 text-zinc-400 hover:border-lime-400/50 hover:text-zinc-100">
+            <span class="nav-dot w-2.5 h-2.5 rounded-full bg-lime-400 shadow-[0_0_8px_rgba(163,230,53,0.8)]"></span>
+            <span>Team</span>
+        </a>
+    </nav>
+
+    <!-- Mobile Quick Nav (small screens only) -->
+    <nav class="md:hidden sticky top-0 z-40 bg-black/90 backdrop-blur border-b border-lime-400/25 px-3 py-2.5 flex items-center justify-around text-xs">
+        <a href="#overview" class="text-lime-400 font-semibold">Overview</a>
+        <a href="#optimizer" class="text-zinc-300 hover:text-lime-400">Optimizer</a>
+        <a href="#team" class="text-zinc-300 hover:text-lime-400">Team</a>
+    </nav>
+
+    <!-- Main Container: Spans 80% of Screen Width on Desktop/Tablet -->
+    <main class="w-[94%] mx-auto md:w-[80%] md:ml-[5%] lg:ml-[6%] md:mr-auto py-6 space-y-20">
+
+        <!-- Top Subtle University Header Bar -->
+        <header class="pt-1">
+            <p class="text-xs sm:text-sm text-lime-400/90 tracking-wide font-medium">
+                Badr University in Cairo (BUC) &bull; Faculty of Engineering &amp; Technology
+            </p>
+        </header>
+
+        <!-- ============================================================
+             SECTION 1: OVERVIEW (HERO)
+             ============================================================ -->
+        <section id="overview" class="scroll-mt-8 min-h-[82vh] flex items-center">
+            <div class="w-full min-h-[66vh] grid grid-cols-1 lg:grid-cols-12 gap-7 items-stretch">
+
+                <!-- Left Glowing Card -->
+                <div class="lg:col-span-7 bg-gradient-to-b from-neutral-950 to-black border border-lime-400/55 shadow-[0_0_32px_rgba(163,230,53,0.16)] rounded-2xl p-8 sm:p-12 xl:p-14 flex flex-col justify-between gap-10">
+                    <div class="space-y-6">
+                        <span class="inline-block px-4 py-1.5 rounded-full text-xs font-semibold tracking-widest uppercase border border-lime-400/45 bg-lime-400/10 text-lime-300">
+                            ELC261 &bull; COURSE PROJECT
+                        </span>
+
+                        <h1 class="text-4xl sm:text-5xl xl:text-6xl font-extrabold tracking-tight text-white leading-[1.1]">
+                            Smart PC &amp; Laptop Optimizer
+                        </h1>
+
+                        <p class="text-zinc-300 text-base sm:text-lg xl:text-xl leading-relaxed max-w-2xl">
+                            An intelligent Dynamic Programming system that finds the optimal PC build or laptop bundle within your exact budget.
+                        </p>
+
+                        <!-- Typewriter Line -->
+                        <div class="pt-2 font-mono text-base sm:text-lg xl:text-xl text-lime-400 min-h-[2.25rem] flex items-center">
+                            <span id="typewriter-text">&gt; Dynamic Programming | 0/1 Knapsack</span>
+                            <span class="inline-block w-2.5 h-5 bg-lime-400 ml-1.5 shadow-[0_0_10px_rgba(163,230,53,0.8)] animate-pulse"></span>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap items-center gap-4 pt-2">
+                        <a href="#optimizer" class="bg-lime-400 text-black font-bold shadow-[0_0_24px_rgba(163,230,53,0.48)] hover:bg-lime-300 hover:shadow-[0_0_32px_rgba(163,230,53,0.68)] hover:-translate-y-0.5 transition px-8 py-3.5 rounded-full text-sm sm:text-base inline-flex items-center gap-2">
+                            <span>Let's Start</span>
+                            <span>&gt;</span>
+                        </a>
+                        <a href="#team" class="px-9 py-3.5 rounded-full text-sm sm:text-base font-semibold border border-lime-400/75 text-lime-400 hover:bg-lime-400/10 transition">
+                            Us
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Glowing Card (BUC Course Info) -->
+                <div class="lg:col-span-5 relative overflow-hidden bg-gradient-to-b from-neutral-950 to-black border border-lime-400/55 shadow-[0_0_32px_rgba(163,230,53,0.16)] rounded-2xl p-8 sm:p-10 xl:p-12 flex flex-col items-center justify-center text-center gap-7">
+                    <!-- Subtle SVG Technical Grid Background (Zero CSS) -->
+                    <svg class="pointer-events-none absolute inset-0 w-full h-full opacity-20 text-lime-400" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <pattern id="buc-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+                                <path d="M 28 0 L 0 0 0 28" fill="none" stroke="currentColor" stroke-width="0.6" stroke-opacity="0.35" />
+                            </pattern>
+                        </defs>
+                        <rect width="100%" height="100%" fill="url(#buc-grid)" />
+                    </svg>
+
+                    <div class="relative z-10 w-full">
+                        <!-- Outlined Neon BUC SVG Logo (Zero CSS) -->
+                        <svg viewBox="0 0 260 95" class="w-56 sm:w-64 xl:w-72 h-auto mx-auto text-lime-400 drop-shadow-[0_0_16px_rgba(163,230,53,0.42)] select-none" aria-label="BUC">
+                            <text x="50%" y="76" text-anchor="middle" fill="transparent" stroke="currentColor" stroke-width="2.5" class="font-black text-[84px] tracking-[0.12em]">BUC</text>
+                        </svg>
+                        <h2 class="text-xl sm:text-2xl xl:text-3xl font-bold text-white mt-2">
+                            Algorithms (ELC261)
+                        </h2>
+                    </div>
+
+                    <div class="relative z-10 w-28 h-px bg-lime-400/35"></div>
+
+                    <div class="relative z-10 space-y-5 text-sm sm:text-base">
+                        <div>
+                            <p class="text-zinc-400 text-xs sm:text-sm flex items-center justify-center gap-1.5">
+                                <svg class="w-4 h-4 text-zinc-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>
+                                <span>Instructor:</span>
+                            </p>
+                            <p class="text-white font-semibold text-base sm:text-lg mt-0.5">Dr. Ahmed Elsakka</p>
+                        </div>
+
+                        <div>
+                            <p class="text-zinc-400 text-xs sm:text-sm flex items-center justify-center gap-1.5">
+                                <svg class="w-4 h-4 text-zinc-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                                <span>Teaching Assistants:</span>
+                            </p>
+                            <p class="text-white font-semibold text-base sm:text-lg mt-0.5">Eng. Nouran nasr &amp; Eng. Alaa Othman</p>
+                        </div>
+                    </div>
+
+                    <div class="relative z-10 pt-1">
+                        <span class="inline-flex items-center gap-2.5 px-6 py-2.5 rounded-full border border-lime-400/50 bg-lime-400/10 shadow-[0_0_20px_rgba(163,230,53,0.18)]">
+                            <svg class="w-4 h-4 text-lime-400 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                            <span class="text-xs sm:text-sm font-medium text-lime-200/80">Team:</span>
+                            <span dir="rtl" lang="ar" class="font-['Aref_Ruqaa','Traditional_Arabic',serif] text-2xl sm:text-3xl font-bold leading-none text-lime-300 drop-shadow-[0_0_12px_rgba(163,230,53,0.65)]">الخوارزميون</span>
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+            SECTION 2: OPTIMIZER (INPUTS & RESULTS)
+            ============================================================ -->
+        <section id="optimizer" class="scroll-mt-8 min-h-[82vh] flex flex-col justify-center space-y-7 py-4">
+
+            <!-- Top Row: 2 Side-by-Side Glowing Cards -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 items-stretch">
+
+                <!-- Top-Left Card: Budget & Mobility -->
+                <div class="lg:col-span-6 bg-gradient-to-b from-neutral-950 to-black border border-lime-400/55 shadow-[0_0_28px_rgba(163,230,53,0.16)] rounded-2xl p-7 sm:p-8 flex flex-col justify-between gap-6">
+                    <div>
+                        <label for="budget-input" class="block text-sm sm:text-base font-medium text-zinc-300 mb-2.5">
+                            Budget (EGP)
+                        </label>
+                        <div class="bg-black border border-lime-400/75 shadow-[0_0_16px_rgba(163,230,53,0.18)] focus-within:border-lime-400 focus-within:shadow-[0_0_22px_rgba(163,230,53,0.35)] rounded-xl px-4 py-3 flex items-center justify-between gap-2 transition">
+                            <input
+                                id="budget-input"
+                                type="number"
+                                min="500"
+                                step="500"
+                                value="50000"
+                                class="w-full bg-transparent text-white text-xl sm:text-2xl font-bold focus:outline-none"
+                            />
+                            <span class="text-sm sm:text-base font-semibold text-lime-400 shrink-0">EGP</span>
+                        </div>
+
+                        <!-- 3 Quick Preset Buttons -->
+                        <div class="flex flex-wrap items-center gap-2.5 mt-3.5">
+                            <button type="button" data-preset="15000" class="preset-btn px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium border border-zinc-700 bg-zinc-900/90 text-zinc-300 hover:border-lime-400/70 hover:text-lime-300 transition">
+                                15,000
+                            </button>
+                            <button type="button" data-preset="30000" class="preset-btn px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium border border-zinc-700 bg-zinc-900/90 text-zinc-300 hover:border-lime-400/70 hover:text-lime-300 transition">
+                                30,000
+                            </button>
+                            <button type="button" data-preset="50000" class="preset-btn px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium border border-lime-400/70 bg-lime-400/15 text-lime-300 transition">
+                                50,000
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="pt-2 border-t border-zinc-800/80">
+                        <p class="text-sm sm:text-base font-medium text-zinc-300 mb-3">Frequently on the move:</p>
+                        <div class="flex flex-wrap items-center gap-7 text-sm sm:text-base">
+                            <label class="inline-flex items-center gap-2.5 cursor-pointer text-zinc-200">
+                                <input type="radio" name="mobility" value="yes" class="accent-lime-400 w-4 h-4" />
+                                <span>Yes <span class="text-zinc-500 text-xs">(Laptop)</span></span>
+                            </label>
+                            <label class="inline-flex items-center gap-2.5 cursor-pointer text-zinc-200">
+                                <input type="radio" name="mobility" value="no" checked class="accent-lime-400 w-4 h-4" />
+                                <span>No <span class="text-zinc-500 text-xs">(PC Build)</span></span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Top-Right Card: Target Categories -->
+                <div class="lg:col-span-6 bg-gradient-to-b from-neutral-950 to-black border border-lime-400/55 shadow-[0_0_28px_rgba(163,230,53,0.16)] rounded-2xl p-7 sm:p-8 flex flex-col justify-between gap-6">
+                    <div>
+                        <p class="text-sm sm:text-base font-medium text-zinc-300 mb-4">Category:</p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-10 gap-y-3.5 text-sm sm:text-base">
+                            <label class="inline-flex items-center gap-2.5 cursor-pointer text-zinc-200">
+                                <input type="checkbox" name="category" value="engineering" checked class="accent-lime-400 w-4 h-4 rounded" />
+                                <span>Engineering</span>
+                            </label>
+                            <label class="inline-flex items-center gap-2.5 cursor-pointer text-zinc-200">
+                                <input type="checkbox" name="category" value="design" class="accent-lime-400 w-4 h-4 rounded" />
+                                <span>Graphic Design</span>
+                            </label>
+                            <label class="inline-flex items-center gap-2.5 cursor-pointer text-zinc-200">
+                                <input type="checkbox" name="category" value="programming" class="accent-lime-400 w-4 h-4 rounded" />
+                                <span>Programming</span>
+                            </label>
+                            <label class="inline-flex items-center gap-2.5 cursor-pointer text-zinc-200">
+                                <input type="checkbox" name="category" value="gaming" class="accent-lime-400 w-4 h-4 rounded" />
+                                <span>Gaming</span>
+                            </label>
+                            <label class="sm:col-span-2 inline-flex items-center gap-2.5 cursor-pointer text-zinc-200">
+                                <input type="checkbox" name="category" value="teaching" class="accent-lime-400 w-4 h-4 rounded" />
+                                <span>Teaching &amp; Meetings</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <p class="text-xs sm:text-sm text-zinc-500 pt-3 border-t border-zinc-800/80">
+                        Select one or more fields &mdash; optimal recommendations update automatically.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Bottom Results Card -->
+            <div class="w-full min-w-0 overflow-hidden bg-gradient-to-b from-neutral-950 to-black border border-lime-400/55 shadow-[0_0_28px_rgba(163,230,53,0.16)] rounded-2xl p-7 sm:p-9 space-y-6">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 border-b border-zinc-800/80 pb-5">
+                    <div class="flex flex-wrap items-center gap-3">
+                        <h2 id="results-title" class="text-xl sm:text-2xl xl:text-3xl font-bold text-white">
+                            Optimal Setup &mdash; Engineering Build
+                        </h2>
+                        <span id="results-badge" class="px-3.5 py-1 rounded-full text-xs font-semibold tracking-wider uppercase border border-lime-400/45 bg-lime-400/10 text-lime-300">
+                            ELC261 &bull; GROUP KNAPSACK
+                        </span>
+                    </div>
+
+                    <div id="results-summary" class="text-sm sm:text-base text-zinc-300 flex flex-wrap items-center gap-x-5 gap-y-1">
+                        <span>Total Cost: <strong class="text-lime-400">0 EGP</strong></span>
+                        <span>Remaining: <strong class="text-zinc-100">0 EGP</strong></span>
+                        <span>Total Score: <strong class="text-lime-300">0 pts</strong></span>
+                    </div>
+                </div>
+
+                <!-- Dynamic Results Content -->
+                <div id="results-body" class="w-full min-w-0 overflow-hidden space-y-6"></div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             SECTION 3: PROJECT TEAM (FOOTER)
+             ============================================================ -->
+        <section id="team" class="scroll-mt-8 min-h-[80vh] flex flex-col justify-center pt-4 pb-8 space-y-10">
+            <div class="text-center space-y-2.5">
+                <h2 class="text-2xl sm:text-3xl xl:text-4xl font-bold text-white inline-flex items-center gap-3">
+                    <svg class="w-7 h-7 text-lime-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                    <span>Project Team</span>
+                </h2>
+                <p class="text-xs sm:text-sm text-zinc-400">
+                    <span class="text-lime-400 font-semibold">ELC261</span> &bull; Design &amp; Analysis of Algorithms &mdash; Computer Engineering
+                </p>
+            </div>
+
+            <div id="team-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-5 gap-5">
+                <!-- Rendered dynamically from TEAM_MEMBERS in data.js -->
+            </div>
+
+            <footer class="rounded-xl border border-zinc-800/90 bg-zinc-950/90 py-3.5 px-5 flex flex-wrap items-center justify-center gap-3 text-xs sm:text-sm text-zinc-400">
+                <span>Smart PC &amp; Laptop Optimizer &bull; Badr University in Cairo (BUC) &bull; 2026</span>
+                <span class="text-zinc-700">&bull;</span>
+                <div class="inline-flex items-center gap-2.5">
+                    <a href="https://www.linkedin.com/in/ammar2029" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn" class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-lime-400/15 border border-lime-400/50 text-lime-400 hover:bg-lime-400 hover:text-black shadow-[0_0_12px_rgba(163,230,53,0.2)] transition">
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                        </svg>
+                    </a>
+                    <a href="https://github.com/Ammar-coder-2029" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub" class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-lime-400/15 border border-lime-400/50 text-lime-400 hover:bg-lime-400 hover:text-black shadow-[0_0_12px_rgba(163,230,53,0.2)] transition">
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/>
+                        </svg>
+                    </a>
+                </div>
+            </footer>
+        </section>
+
+    </main>
+
+    <!-- Exact Script Load Order (Non-Module Vanilla JS) -->
+    <script src="data.js"></script>
+    <script src="algorithms.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
